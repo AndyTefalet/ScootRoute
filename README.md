@@ -4,6 +4,8 @@
 
 This repository is for recruiters, developers, and anyone who wants to explore ScooTransit. A **separate private repository** contains the full source code, algorithms, and development history.
 
+[View the private repository →](https://github.com/AndyTefalet/ScootTransit) *(access required)*
+
 **The best bus for your trip may be too far away to catch on foot.**
 
 I built ScooTransit to plan door-to-door trips for riders who carry their own electric scooter on public transit. It finds faster lines within riding distance and checks where getting off early and riding the rest of the way saves time.
