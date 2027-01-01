@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" stroke="#0F172A" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+  <title>ScooTransit</title>
+  <circle cx="7" cy="30" r="4.3"/>
+  <circle cx="33" cy="30" r="4.3"/>
+  <path d="M11.3 30H20l9-11m4 11L25.5 5H18"/>
+  <path d="M15.5 8 9 18h5l-1.7 6L22 13h-6.2l2.3-5Z" stroke="none" fill="#0F172A"/>
+</svg>
